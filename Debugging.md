@@ -1,4 +1,6 @@
-## **If you get a server error on the frontend, check to see that the `.htaccess` file in `backend/wordpress` has the following rules. They may have been overwritten during setup.**
+## Frontend Server Error
+
+If you get a server error on the frontend, check to see that the `.htaccess` file in `backend/wordpress` has the following rules. They may have been overwritten during setup.
 
 ```shell script
 # BEGIN WordPress
@@ -18,13 +20,17 @@ RewriteRule . /index.php [L]
 # END WordPress
 ```
 
-## **If you're getting another error on the frontend.**
+## Frontend Other Errors
+
+If you're getting another error on the frontend:
 
 - Check if all the required WordPress plugins form `backend/wordpress/composer.json` are Activated by going to "WordPress Admin Panel > Plugins".
 - Ensure you have updated the block registry by going to "WordPress Admin Panel > GraphQL Gutenberg".
 - Ensure that `.env` file has the correct env variables and values in `frontend/.env`.
 
-## **If you need to change `php.ini`'s `upload_max_filesize` directive, add the following to the `.htaccess` file in `backend/wordpress`, customizing limits for your needs.**
+## PHP `upload_max_filesize`
+
+If you need to change `php.ini`'s `upload_max_filesize` directive, add the following to the `.htaccess` file in `backend/wordpress`, customizing limits for your needs.
 
 ```shell script
 

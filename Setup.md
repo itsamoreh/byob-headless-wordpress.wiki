@@ -1,5 +1,3 @@
-## Setup
-
 First, clone or fork the repo and `cd` into it.
 
 ```bash

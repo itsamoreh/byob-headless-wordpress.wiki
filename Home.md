@@ -1,6 +1,6 @@
 Welcome to the `byob-headless-wordpress` wiki!
 
-* [Setup](/Setup)
+* [[Setup]]
 * Methodology
 * Creating Blocks
 * Deploying
